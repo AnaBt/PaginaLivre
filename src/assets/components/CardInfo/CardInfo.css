@@ -1,0 +1,53 @@
+.cardInfoHolder{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: aqua;
+    height: 5.125rem;
+    padding: 0.75rem;
+    backdrop-filter: blur(13px);
+    background-color: #1d2236de;
+    border-radius: 0.75rem;
+    margin-bottom: 0.5rem;
+}
+
+.lado_direito{
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    width: 70%;
+}
+
+.lado_esquerdo{
+    width: 30%;
+    height: 100%;
+}
+
+.lado_direito .paragrafo_info{
+    font-size: 0.525rem;
+    box-sizing: content-box;
+    font-weight: bold;
+    width: fit-content;
+    padding: 0.3rem;
+    border-radius: 0.25rem;
+    
+}
+
+.verde{
+    color: #52ffa1;
+    background-color: #52ffa11a;
+}
+
+.roxo{
+    color: #8465ff;
+    background-color: #8465ff1a;
+}
+
+.cinza{
+    color : #aeb0b2;
+}
+
+.termina {
+    font-size: 0.775rem;
+}

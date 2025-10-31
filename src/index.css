@@ -1,0 +1,72 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: white;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+    background-color: #010916;
+}
+
+.globalContainer{
+  padding: 3.5rem;
+    width: 100%;
+    height: 100%;
+    background-color:#010916;
+}
+
+header {
+  background-color: #010916;
+}
+#root{
+  width: 100%;
+}
+
+.aumentar{
+  transition: 0.3s all ease;
+}
+.aumentar:hover{
+  transform: scale(1.02);
+}
+
+@media (max-width : 848px){
+  .globalContainer{
+  padding: 0.5rem;
+  }
+  header .cabecalho h2{
+    font-size: 1.6rem !important;
+  }
+  .cabecalho{
+    flex-wrap: wrap;
+    width: 100%;
+  }
+  .cabecalho img {
+    height: 3.8vw
+  }
+  .cabecalho p{
+    font-size: 1rem;
+    margin-bottom: 0.25rem !important;
+  }
+
+  
+}
+
+@media (max-width : 440px){
+  header .cabecalho h2{
+    font-size: 1rem !important;
+  }
+  
+  header .cabecalho img {
+    height: 3.8vw
+  }
+  header .cabecalho p{
+    font-size: 0.6rem;
+    margin-bottom: 0.25rem !important;
+  }
+}

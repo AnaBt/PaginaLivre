@@ -1,0 +1,79 @@
+header {
+  position: relative;
+}
+.cabecalho {
+  position: absolute;
+  top: 25%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: white;
+  z-index: 1;
+}
+
+.cabecalho h2{
+    font-size: 2.8rem;
+    margin-bottom: 0.5rem;
+}
+
+.cabecalho p{
+    font: 1rem;
+    color : #808080;
+    margin-bottom: 2rem;
+}
+
+.cabecalho_logos img{
+    margin-left: 1rem;
+}
+.lock , .lockSide , .lockSide2{
+    width: 25vw;
+    position: absolute;
+    z-index: 100;
+    animation: floating1 3s ease-in-out infinite;
+}
+.lock{
+    left: 50%;
+    top : 55%;
+    transform: translate(-50%, -0%);
+    animation: floating2 3s ease-in-out infinite; 
+}
+
+.lockSide{
+    width: 20vw;
+    left: 25%;
+    top : 57%;
+    transform: translate(-50%, -0%);
+}
+
+.lockSide2{
+    width: 22vw;
+    right: -2%;
+    top : 57%;
+    transform: translate(-50%, -0%);
+}
+
+
+
+@keyframes floating1 {
+  0% {
+    transform: translate(-50%, -0%) translateY(0);
+  }
+  50% {
+    transform: translate(-50%, -0%) translateY(-30px);
+  }
+  100% {
+    transform: translate(-50%, -00%) translateY(0);
+  }
+}
+
+@keyframes floating2 {
+  0% {
+    transform: translate(-50%, -0%) translateY(0);
+  }
+  50% {
+    transform: translate(-50%, -0%) translateY(-25px);
+  }
+  100% {
+    transform: translate(-50%, -00%) translateY(0);
+  }
+}

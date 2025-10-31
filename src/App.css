@@ -1,0 +1,113 @@
+/* Garantir que o body e o html ocupem 100% da altura */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+/* A div globalContainer vai ocupar 100% da tela */
+.globalContainer {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.setaDireita {
+  z-index: 1;
+  max-width: 11.5rem;
+  position: absolute;
+  inset: auto auto -7rem -3.25rem;
+}
+.manHolder{
+    flex-wrap: wrap;
+    display: flex;
+    flex-direction: row;
+    background-image: url("./man.png");
+    background-size: cover;
+    background-repeat: no-repeat; /* A imagem não vai se repetir */
+  background-position: center;  
+    width: 100%;
+  height: 100vh;
+}
+
+.manHolder .content{
+  padding: 2rem;
+}
+
+footer{
+    width: 100%;
+  height: 100vh;
+  background-color: #020916;
+}
+.bgfooter{
+    width: 100%;
+    height: 100%;
+}
+
+.footer{
+  padding: 4rem;
+  margin: 0;
+  width: 100%;
+  height: 100px;
+  background-color: #020916;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.footerDireito{
+  display: flex;
+  gap:1rem;
+  flex-direction: column;
+}
+
+.footerDireito p {
+  color: gray;
+}
+.content{
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    align-items: start;
+    width: 100%;
+    height: 65%;
+    font-size: 1.7rem;
+}
+
+
+
+@media (max-width: 1024px) {
+    .manHolder{
+      background-image: url("./man2.png");
+      
+    }
+
+    .manHolder .content{
+      height: fit-content;
+      align-self: flex-end;
+      padding: 0.95rem;
+    }
+    .manHolder p {
+      width: 100% !important;
+    }
+    .manHolder .marquee-container {
+      align-self: flex-end;
+    }
+  
+}
+@media (max-width: 588px) {
+  .manHolder{
+    background-image: none;
+    align-items: flex-start;
+    height: fit-content;
+    background-color: #041124;
+  }
+  .manHolder .content{
+    height: 50%;
+  }
+  .manHolder .marquee-container , .marquee{
+    display: none;
+    height: 0%;
+  }
+}
+
